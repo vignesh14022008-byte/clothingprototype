@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f4ef">
+  <meta name="description" content="ABC is a modern clothing shop for confident everyday style. Explore new arrivals, thoughtful fits and limited-time offers.">
+  <title>ABC — Wear your own rules</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">
+    <span>THE ABC EDIT IS HERE</span>
+    <span class="announcement-separator">•</span>
+    <span>GET 20% OFF YOUR FIRST ORDER</span>
+    <span class="announcement-code">USE CODE <strong>ABC20</strong></span>
+  </div>
+
+  <div id="shopView">
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="ABC home"><span>abc</span><i>.</i></a>
+      <button class="menu-toggle icon-button" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <a href="#new-arrivals" data-nav-category="All">New in</a>
+        <a href="#shop-by" data-nav-category="Women">Women</a>
+        <a href="#shop-by" data-nav-category="Men">Men</a>
+        <a href="#new-arrivals" data-nav-category="Sale">Sale <span class="nav-sale-dot"></span></a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button search-toggle" id="searchToggle" aria-label="Search products">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+        </button>
+        <button class="bag-button" id="bagButton" aria-label="Open shopping bag">
+          <span class="bag-label">Bag</span>
+          <span class="bag-count" id="bagCount">0</span>
+        </button>
+      </div>
+    </header>
+
+    <div class="search-bar" id="searchBar" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+      <input type="search" id="productSearch" placeholder="Search clothes, colours, styles..." aria-label="Search products">
+      <button class="search-close" id="searchClose" aria-label="Close search">✕</button>
+    </div>
+
+    <main id="top">
+      <section class="hero">
+        <img class="hero-image" src="https://images.unsplash.com/photo-1744374345182-ad26dd573b53?auto=format&amp;fit=crop&amp;w=2200&amp;q=85" alt="Two models in sculptural neutral fashion looks" fetchpriority="high">
+        <div class="hero-shade"></div>
+        <div class="hero-copy">
+          <p class="eyebrow hero-eyebrow">A NEW POINT OF VIEW</p>
+          <h1>Wear your<br><em>own rules.</em></h1>
+          <p class="hero-description">Pieces with a little more personality. Made for the way you move through the world.</p>
+          <div class="hero-actions">
+            <a class="button button-light" href="#new-arrivals">Shop new arrivals <span aria-hidden="true">↗</span></a>
+            <a class="text-link hero-link" href="#shop-by">Find your fit <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <div class="hero-caption"><span>01 / 04</span><span>THE EVERYDAY EXPERIMENT</span></div>
+        <div class="hero-stamp" aria-hidden="true">NEW<br>SEASON</div>
+      </section>
+
+      <section class="benefit-strip" aria-label="Shop benefits">
+        <div><span class="benefit-icon">✳</span><span>Free shipping over ₹2,999</span></div>
+        <div><span class="benefit-icon">↺</span><span>Easy 14-day returns</span></div>
+        <div><span class="benefit-icon">♡</span><span>Made to be worn on repeat</span></div>
+      </section>
+
+      <section class="section category-section" id="shop-by">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">FIND YOUR SOMETHING</p>
+            <h2>Good things, <em>by mood.</em></h2>
+          </div>
+          <p class="section-side-note">A little structure. A lot of freedom.</p>
+        </div>
+        <div class="category-grid">
+          <button class="category-card category-women" data-category="Women">
+            <img src="https://images.unsplash.com/photo-1600704514770-f2c4d5a4220e?auto=format&amp;fit=crop&amp;w=900&amp;q=82" alt="Model wearing a tailored dark outfit" loading="lazy">
+            <span class="category-index">01</span>
+            <span class="category-title">Her kind of fit <b>↗</b></span>
+          </button>
+          <button class="category-card category-men" data-category="Men">
+            <img src="https://images.unsplash.com/photo-1620228922597-cca58f177310?auto=format&amp;fit=crop&amp;w=900&amp;q=82" alt="Casual brown jacket and denim outfit" loading="lazy">
+            <span class="category-index">02</span>
+            <span class="category-title">His kind of fit <b>↗</b></span>
+          </button>
+          <button class="category-card category-dresses" data-category="Dresses">
+            <img src="https://images.unsplash.com/photo-1622080159549-11537bf939e6?auto=format&amp;fit=crop&amp;w=900&amp;q=82" alt="Model in a vibrant orange long-sleeve dress" loading="lazy">
+            <span class="category-index">03</span>
+            <span class="category-title">One-piece wonders <b>↗</b></span>
+          </button>
+        </div>
+      </section>
+
+      <section class="section product-section" id="new-arrivals">
+        <div class="section-heading product-heading">
+          <div>
+            <p class="eyebrow">THE GOOD STUFF</p>
+            <h2>New in, <em>right now.</em></h2>
+          </div>
+          <div class="product-tools">
+            <div class="filter-tabs" role="group" aria-label="Filter products">
+              <button class="filter-tab active" data-filter="All">Everything</button>
+              <button class="filter-tab" data-filter="Women">Women</button>
+              <button class="filter-tab" data-filter="Men">Men</button>
+              <button class="filter-tab" data-filter="Dresses">Dresses</button>
+              <button class="filter-tab filter-sale" data-filter="Sale">On sale <span>✳</span></button>
+            </div>
+            <label class="sort-control">Sort
+              <select id="sortProducts" aria-label="Sort products">
+                <option value="featured">Featured</option>
+                <option value="price-low">Price: low to high</option>
+                <option value="price-high">Price: high to low</option>
+                <option value="discount">Biggest discount</option>
+              </select>
+            </label>
+          </div>
+        </div>
+        <div class="product-grid" id="productGrid" aria-live="polite"></div>
+        <p class="empty-products" id="emptyProducts" hidden>No pieces found. Try a different search or filter.</p>
+        <div class="view-all-wrap"><button class="button button-outline" id="viewAllButton">Explore the collection <span aria-hidden="true">↗</span></button></div>
+      </section>
+
+      <section class="editorial">
+        <div class="editorial-photo">
+          <img src="https://images.unsplash.com/photo-1719847397144-138ef88f0025?auto=format&amp;fit=crop&amp;w=1200&amp;q=82" alt="Bold patterned suit styled for a modern editorial" loading="lazy">
+          <span class="editorial-photo-label">ABC / STUDY 002</span>
+        </div>
+        <div class="editorial-copy">
+          <p class="eyebrow">A NOTE FROM THE STUDIO</p>
+          <h2>Getting dressed<br>should feel like<br><em>being yourself.</em></h2>
+          <p>We make considered pieces for everyday life: easy to wear, hard to forget, and always a little bit unexpected.</p>
+          <a href="#our-story" class="text-link">A little about us <span aria-hidden="true">→</span></a>
+          <div class="editorial-mark">A<br>B<br>C</div>
+        </div>
+      </section>
+
+      <section class="sale-banner">
+        <div class="sale-banner-inner">
+          <p class="eyebrow">A LITTLE NUDGE</p>
+          <h2>Good style.<br><em>Better prices.</em></h2>
+          <p>Find your next favourite in the ABC sale edit.</p>
+          <button class="button button-dark" data-category="Sale">Shop the sale <span aria-hidden="true">↗</span></button>
+          <span class="sale-burst" aria-hidden="true">UP TO<br><strong>30%</strong><br>OFF</span>
+        </div>
+        <div class="sale-image-wrap">
+          <img src="https://images.unsplash.com/photo-1585816443638-f5a9c250c3c3?auto=format&amp;fit=crop&amp;w=1100&amp;q=82" alt="Model in a textured neutral midi dress" loading="lazy">
+        </div>
+      </section>
+
+      <section class="quote-section" id="our-story">
+        <p class="eyebrow">THE ABC FEELING</p>
+        <blockquote>“The best outfit is the one that lets you<br class="desktop-break"> get on with being <em>you.</em>”</blockquote>
+        <span class="quote-attribution">A LITTLE REMINDER FROM ABC</span>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a class="brand brand-footer" href="#top">abc<i>.</i></a>
+          <p>Clothes for becoming<br>more yourself.</p>
+          <div class="social-links"><a href="#top" aria-label="Instagram">ig ↗</a><a href="#top" aria-label="Pinterest">pin ↗</a><a href="#top" aria-label="TikTok">tik ↗</a></div>
+        </div>
+        <div class="footer-column"><h3>THE SHOP</h3><a href="#new-arrivals">New arrivals</a><a href="#shop-by">Women</a><a href="#shop-by">Men</a><a href="#new-arrivals">Sale edit</a></div>
+        <div class="footer-column"><h3>HERE TO HELP</h3><a href="#footer-note">Shipping & returns</a><a href="#footer-note">Size guide</a><a href="#footer-note">Contact us</a><a href="#footer-note">FAQs</a></div>
+        <div class="newsletter">
+          <p class="eyebrow">GOOD MAIL ONLY</p>
+          <h3>A little ABC in your inbox.</h3>
+          <form id="newsletterForm" class="newsletter-form">
+            <label class="sr-only" for="newsletterEmail">Your email address</label>
+            <input id="newsletterEmail" type="email" placeholder="Your email address" required>
+            <button type="submit" aria-label="Join the mailing list">→</button>
+          </form>
+          <p class="newsletter-note" id="newsletterNote">New pieces, little surprises, no noise.</p>
+        </div>
+      </div>
+      <div class="footer-bottom" id="footer-note">
+        <span>© 2026 ABC STUDIO</span><span>MADE FOR EVERY DAY, NOT EVERYBODY ELSE</span>
+        <a class="admin-entry" href="?admin">Store owner? <strong>Open admin preview ↗</strong></a>
+      </div>
+      <div class="prototype-photo-note">Prototype photography is for layout preview. Replace it with photos of your actual products before taking orders.</div>
+    </footer>
+  </div>
+
+  <main id="adminView" class="admin-view" hidden>
+    <section id="adminLogin" class="admin-login">
+      <a class="brand" href="./index.html"><span>abc</span><i>.</i></a>
+      <div class="login-card">
+        <span class="admin-tag">ABC / STORE ADMIN</span>
+        <h1>Good to see you.</h1>
+        <p>This is a clickable demo of the store-owner workflow.</p>
+        <div class="login-note"><strong>Prototype preview</strong><br>This screen does not use real accounts or protect a live shop.</div>
+        <button class="button button-dark login-button" id="enterAdmin">Enter admin preview <span aria-hidden="true">→</span></button>
+        <a class="back-shop" href="./index.html">← Back to the customer shop</a>
+      </div>
+      <p class="login-foot">DEMO ONLY · NO REAL CUSTOMER OR PAYMENT DATA</p>
+    </section>
+
+    <section id="adminDashboard" class="admin-dashboard" hidden>
+      <aside class="admin-sidebar">
+        <a class="brand" href="./index.html"><span>abc</span><i>.</i></a>
+        <div class="admin-shop-label"><span class="admin-avatar">A</span><span><strong>ABC Studio</strong><small>Store admin</small></span></div>
+        <nav class="admin-nav" aria-label="Admin sections">
+          <a class="admin-nav-link active" href="#adminProducts"><span>▦</span> Overview</a>
+          <a class="admin-nav-link" href="#adminProducts"><span>◈</span> Products <b id="adminNavCount">0</b></a>
+          <a class="admin-nav-link" href="#ordersPreview"><span>▤</span> Orders <b class="nav-new-count">3</b></a>
+          <a class="admin-nav-link" href="#storeSettings"><span>⚙</span> Store settings</a>
+        </nav>
+        <div class="admin-sidebar-bottom">
+          <div class="demo-status"><span></span> Demo store is live</div>
+          <a href="./index.html" class="visit-store">↗ <span>View customer shop</span></a>
+          <button id="adminLogout" class="logout-button">Log out of preview</button>
+        </div>
+      </aside>
+      <div class="admin-main">
+        <header class="admin-topbar">
+          <div><span class="admin-breadcrumb">ABC STUDIO</span><span class="breadcrumb-slash">/</span><strong>Overview</strong></div>
+          <a href="./index.html" class="admin-view-store">View your shop <span>↗</span></a>
+        </header>
+        <div class="admin-content">
+          <div class="admin-welcome">
+            <div><p class="eyebrow">MONDAY, YOUR SHOP IS LOOKING GOOD</p><h1>Here's your little corner<br>of the internet.</h1></div>
+            <button class="button button-dark add-product-top" id="jumpToProductForm">+ Add a product</button>
+          </div>
+          <div class="stats-grid">
+            <article class="stat-card"><span>Active products</span><strong id="statProducts">0</strong><small><i>↗</i> in your collection</small></article>
+            <article class="stat-card"><span>Units in stock</span><strong id="statStock">0</strong><small><i>↗</i> across all sizes</small></article>
+            <article class="stat-card"><span>Orders to review</span><strong>03</strong><small><i>•</i> demo orders</small></article>
+          </div>
+          <div class="admin-columns">
+            <section class="admin-panel product-editor" id="adminProducts">
+              <div class="panel-heading"><div><p class="eyebrow">YOUR COLLECTION</p><h2 id="formHeading">Add a product</h2></div><span class="panel-step">01 / PRODUCT</span></div>
+              <form id="productForm">
+                <input type="hidden" id="productId">
+                <div class="upload-zone" id="uploadZone">
+                  <input type="file" id="productPhoto" accept="image/*" class="file-input">
+                  <div class="upload-icon">↑</div>
+                  <strong>Drop a photo here or <span>browse files</span></strong>
+                  <small>JPG or PNG · compressed for this demo</small>
+                  <img id="photoPreview" class="photo-preview" alt="Selected product preview" hidden>
+                </div>
+                <label class="field-label" for="productName">Product name</label>
+                <input class="admin-input" id="productName" placeholder="e.g. Everyday Linen Shirt" required maxlength="70">
+                <div class="field-row">
+                  <div><label class="field-label" for="productPrice">Selling price (₹)</label><input class="admin-input" id="productPrice" type="number" min="1" step="1" placeholder="2490" required></div>
+                  <div><label class="field-label" for="productCompare">Was price (₹)</label><input class="admin-input" id="productCompare" type="number" min="0" step="1" placeholder="2990"></div>
+                </div>
+                <div class="field-row">
+                  <div><label class="field-label" for="productCategory">Category</label><select class="admin-input" id="productCategory"><option>Women</option><option>Men</option><option>Dresses</option><option>Unisex</option></select></div>
+                  <div><label class="field-label" for="productStock">Total stock</label><input class="admin-input" id="productStock" type="number" min="0" step="1" placeholder="12" required></div>
+                </div>
+                <label class="field-label" for="productSizes">Sizes available</label>
+                <input class="admin-input" id="productSizes" placeholder="XS, S, M, L, XL">
+                <label class="field-label" for="productDescription">Short description</label>
+                <textarea class="admin-input admin-textarea" id="productDescription" rows="3" maxlength="240" placeholder="A few words that help shoppers picture it..."></textarea>
+                <button class="button button-dark save-product-button" type="submit" id="saveProductButton">Publish product <span>↗</span></button>
+                <button class="cancel-edit-button" type="button" id="cancelEdit" hidden>Cancel editing</button>
+                <p class="admin-form-message" id="adminFormMessage" aria-live="polite"></p>
+              </form>
+            </section>
+            <section class="admin-panel inventory-panel">
+              <div class="panel-heading inventory-heading"><div><p class="eyebrow">THE RAIL</p><h2>Your products</h2></div><span class="inventory-total" id="inventoryTotal">0 ITEMS</span></div>
+              <div class="inventory-list" id="inventoryList"></div>
+            </section>
+          </div>
+          <section class="admin-panel orders-panel" id="ordersPreview">
+            <div class="panel-heading"><div><p class="eyebrow">COMING THROUGH</p><h2>Recent orders</h2></div><span class="order-demo-label">DEMO DATA</span></div>
+            <div class="orders-table-wrap">
+              <table class="orders-table">
+                <thead><tr><th>ORDER</th><th>CUSTOMER</th><th>DATE</th><th>STATUS</th><th>TOTAL</th></tr></thead>
+                <tbody>
+                  <tr><td>#ABC-1042</td><td>Priya S.</td><td>Today, 10:42</td><td><span class="status-pill status-new">New</span></td><td>₹4,289</td></tr>
+                  <tr><td>#ABC-1041</td><td>Arjun M.</td><td>Today, 09:18</td><td><span class="status-pill status-packed">Packed</span></td><td>₹2,990</td></tr>
+                  <tr><td>#ABC-1040</td><td>Mira R.</td><td>Yesterday</td><td><span class="status-pill status-shipped">Shipped</span></td><td>₹3,499</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+          <div class="admin-demo-note" id="storeSettings"><strong>Just a prototype.</strong> Products you add are saved in this browser only. A real shop needs secure admin sign-in, online storage, a database, and a payment provider.</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="overlay" id="overlay" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag" aria-hidden="true">
+    <div class="drawer-head"><div><p class="eyebrow">YOUR ABC EDIT</p><h2>Your bag <span id="drawerCount">(0)</span></h2></div><button class="close-button" id="closeBag" aria-label="Close shopping bag">×</button></div>
+    <div class="shipping-progress"><span id="shippingMessage">Add something lovely to your bag.</span><div class="progress-track"><i id="shippingProgress"></i></div></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-empty" id="cartEmpty"><span>♡</span><h3>Your bag is taking a little break.</h3><p>Find something that feels like you.</p><button class="button button-dark" id="continueShopping">Keep browsing</button></div>
+    <div class="cart-footer" id="cartFooter">
+      <div class="subtotal-line"><span>Subtotal</span><strong id="cartSubtotal">₹0</strong></div>
+      <p>Shipping and taxes calculated at checkout.</p>
+      <button class="button button-dark checkout-button" id="checkoutButton">Continue to checkout <span>↗</span></button>
+      <span class="checkout-demo-hint">Prototype checkout · no payment is processed</span>
+    </div>
+  </aside>
+
+  <dialog class="product-dialog" id="productDialog">
+    <button class="dialog-close" id="dialogClose" aria-label="Close product details">×</button>
+    <div id="productDialogContent"></div>
+  </dialog>
+  <dialog class="checkout-dialog" id="checkoutDialog">
+    <button class="dialog-close" id="checkoutClose" aria-label="Close checkout">×</button>
+    <div class="checkout-content">
+      <p class="eyebrow">THE LAST LITTLE STEP</p>
+      <h2>Nice choices.</h2>
+      <p>This is a prototype checkout. No payment or order will be sent.</p>
+      <div class="checkout-summary" id="checkoutSummary"></div>
+      <button class="button button-dark" id="finishDemoOrder">Finish demo order <span>↗</span></button>
+      <span class="checkout-demo-hint">Real checkout will need a payment service.</span>
+    </div>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
